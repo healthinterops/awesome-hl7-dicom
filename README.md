@@ -167,6 +167,7 @@ the single most important fact in HL7 tooling right now.
   conformance profiling. (commercial)
 - [HL7 Inspector Neo](https://www.hl7inspector.com/) - Free browser-based HL7 analyzer and editor.
 - [HL7 Viewer](https://www.hl7viewer.com/) - Free client-side parser. Nothing is uploaded.
+- [HL7 Toolbox](https://hl7toolbox.com/) - Browser-based HL7 v2 viewer, validator, and side-by-side message diff, with a PHI de-identifier. Fully [open source](https://github.com/healthinterops/hl7toolbox); client-side claims are auditable from the published code.
 
 > **Do not paste production HL7 into a web tool you don't control.** Not the viewers above, not any
 > of them. "100% client-side, nothing leaves your browser" is a *claim*, and it is routinely made by
