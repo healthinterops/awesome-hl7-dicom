@@ -46,7 +46,7 @@ A curated list of awesome HL7 and DICOM resources, tips, and guides.
 ## HL7 Software
 - [Mirth Connect](https://github.com/nextgenhealthcare/connect) - The swiss army knife of healthcare integration.
 - [HL7 Soup](https://www.hl7soup.com/) - HL7 Interface Engine, Editor and Analysis Software
-
+- [HL7 Toolbox](https://hl7toolbox.com/) - Browser-based HL7 v2 viewer, validator, and side-by-side message diff, with a PHI de-identifier. Fully [open source](https://github.com/healthinterops/hl7toolbox); client-side claims are auditable from the published code.
 ## HL7 Security
 
 ## DICOM Notes
